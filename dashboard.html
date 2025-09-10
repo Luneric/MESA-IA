@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - MESA-IA</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Welcome, <span id="userDisplay"></span>!</h1>
+    <button onclick="logout()">Logout</button>
+
+    <h2>Post a Comment</h2>
+    <textarea id="commentInput" placeholder="Write something..."></textarea>
+    <button onclick="postComment()">Post</button>
+
+    <h2>All Comments</h2>
+    <div id="commentsSection"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
